@@ -1,0 +1,17 @@
+message,category
+Unable to login,Technical
+Application crashes,Technical
+Website is not loading,Technical
+Getting a server error,Technical
+Incorrect invoice amount,Billing
+Payment failed,Billing
+Request a refund,Billing
+Charged twice for subscription,Billing
+Reset my password,Account
+Update my profile,Account
+Cancel my subscription,Account
+Change my email address,Account
+Thank you for your help,General
+What are your working hours,General
+I need more information,General
+Contact customer service,General
